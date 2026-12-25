@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Question answer boxes",
+    "description": "When an AI reply contains two or more numbered questions, adds an answer box directly after each question. Fill in the boxes and send all your answers back through the composer."
+  }
+}

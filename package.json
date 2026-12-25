@@ -1,0 +1,52 @@
+{
+  "name": "@local/question-answer-boxes",
+  "version": "0.1.0",
+  "description": "Adds an answer box directly after each numbered question when an AI reply contains two or more questions.",
+  "author": "xinGeeks",
+  "homepage": "https://github.com/xinGeeks/dsh-question-answer-boxes#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/xinGeeks/dsh-question-answer-boxes.git"
+  },
+  "bugs": {
+    "url": "https://github.com/xinGeeks/dsh-question-answer-boxes/issues"
+  },
+  "keywords": [
+    "dsh-plugin",
+    "deepseek-harness"
+  ],
+  "type": "module",
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "README.md",
+    "icon.svg",
+    "assets",
+    "screenshots.json"
+  ],
+  "engines": {
+    "dsh": "^0.3.0-rc.5"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-client-locale",
+        "@deepseek-ai/dsh-client-ui-conversation",
+        "@deepseek-ai/dsh-client-ui-chat"
+      ]
+    }
+  }
+}
