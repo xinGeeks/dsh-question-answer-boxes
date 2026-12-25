@@ -7,6 +7,7 @@
 - 仓库：<https://github.com/xinGeeks/dsh-question-answer-boxes>
 - 默认分支：`main`
 - GitHub topic：`dsh-plugin`（需要在 GitHub 仓库页面的 About 里添加）
+- 初始版本已推送到 `main`（提交 `92e78e3`）。
 
 ## 投稿步骤
 
