@@ -6,7 +6,7 @@
 
 - 仓库：<https://github.com/xinGeeks/dsh-question-answer-boxes>
 - 默认分支：`main`
-- GitHub topic：`dsh-plugin`（需要在 GitHub 仓库页面的 About 里添加）
+- GitHub topic：`dsh-plugin`（已添加）
 - 初始版本已推送到 `main`（提交 `92e78e3`）。
 
 ## 投稿步骤
@@ -35,3 +35,9 @@
 
 - 在 GitHub Release 上传一个预构建 `.tgz`，然后在条目中加 `tarball:`。这个插件全是 JS，从 GitHub 源码安装应该不需要预构建包。
 - 真正公开前还需处理尚未完成的验证/解析边界问题；本机 E2E 记录在 `output/question-answer-boxes-e2e/REPORT.md`。
+
+## 已提交
+
+- 投稿 PR：<https://github.com/awesome-dsh-plugin/awesome-dsh-plugin/pull/27018>
+- 提交分支：`xinGeeks:submit-xinGeeks-question-answer-boxes`（commit `eab91e80`）
+- 本地 `node scripts/generate-readme.mjs` 校验通过；GitHub CI `check` 已通过，PR 当前为 open、mergeable。
